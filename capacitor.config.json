@@ -1,0 +1,5 @@
+{
+  "appId": "loan.manager.app",
+  "appName": "Loan Manager",
+  "webDir": "dist"
+}
